@@ -1,6 +1,6 @@
 ###### Logistics
 
-* [[Setup]
+* [[Setup]]
 * [[Guidelines for Contributing]]
 * [[Deploying to Production]]
 
