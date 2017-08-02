@@ -6,9 +6,9 @@
 
 ###### Architecture
 
-* [Models](https://github.com/BerkeleyAutomation/malasakit-v1/wiki/Models)
+* [[Models]]
 
 ###### Frontend
 
-* [User Interface](https://github.com/BerkeleyAutomation/malasakit-v1/wiki/User-Interface)
-* [Site Administration](https://github.com/BerkeleyAutomation/malasakit-v1/wiki/Site-Administration)
+* [[User Interface]]
+* [[Site Administration]]
