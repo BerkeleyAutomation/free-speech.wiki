@@ -1,4 +1,4 @@
-This guide will help you run Malasakit on your local machine.
+This guide will help you run free-speech on your local machine.
 You should have basic knowledge of the `git` version control system and access to a UNIX-like machine.
 ([GitHub's tutorial](https://try.github.io/) is a good place to start for learning `git`, and [Git Bash](https://git-for-windows.github.io/) is recommended for Windows users.)
 
@@ -10,14 +10,14 @@ $ git clone https://github.com/BerkeleyAutomation/free-speech.git
 ```
 
 ## Dependencies
-Malasakit is written primarily in the Python and JavaScript programming languages.
-To run Malasakit, your machine must have a web browser and a Python 2 interpreter (preferably Python 2.7).
+free-speech is written primarily in the Python and JavaScript programming languages.
+To run free-speech, your machine must have a web browser and a Python 2 interpreter (preferably Python 2.7).
 Python is typically shipped with most Unix-like systems, including macOS and Linux.
 You can verify your version of Python by running `python -V` from the command line.
 
 ### Python Packages
 
-In addition, Malasakit requires additional packages not included in a base Python installation.
+In addition, free-speech requires additional packages not included in a base Python installation.
 These packages include:
 * [`django`](https://www.djangoproject.com/): a web application framework
 * `openpyxl`: a library for reading and writing Microsoft Excel spreadsheets
@@ -81,7 +81,7 @@ You can also set up a virtual environment with [Anaconda](http://justinmi.me/blo
 For front-end development, you should install [`node` and `npm`](https://www.npmjs.com/get-npm), which will allow you to install packages written in JavaScript.
 (You can think of `npm` as the JavaScript analog of `pip` for Python.)
 
-The packages Malasakit uses are:
+The packages free-speech uses are:
 * `less`: a compiler for [LESS](http://lesscss.org/), a CSS preprocessor that allows for greater abstraction
 * `watch-lessc`: an application that watches your LESS files for changes, then automatically compiles them with `lessc`
 
@@ -93,7 +93,7 @@ $ npm install -g
 
 The `-g` flag tells NPM to install the packages listed in `dependencies` and `devDependencies` in `package.json` globally, so you may need to prepend this command with `sudo`.
 
-To compile the stylesheets once, navigate to `malasakit-v1/malasakit-django/pcari/static/css`, then run
+To compile the stylesheets once, navigate to `free-speech/free-speech-django/app/static/css`, then run
 
 ```
 $ lessc -x main.less main.min.css
@@ -114,7 +114,7 @@ To set up a local database for development purposes, from the `free-speech-djang
 $ python manage.py migrate
 ```
 
-After this command, you should now see a `db.sqlite3` file in the `malasakit-django` directory.
+After this command, you should now see a `db.sqlite3` file in the `free-speech-django` directory.
 
 To obtain a populated SQLite file, contact the maintainers.
 
